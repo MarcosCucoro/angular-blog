@@ -1,22 +1,14 @@
 <div class="container__big-card">
   <a href="#">
     <div class="big-card__picture">
-      <img
-        src="https://angular.dev/assets/images/ng-image.jpg"
-        alt=""
-        height="200px"
-        width="300px"
-      />
+      <img src="{{ photoCover }}" alt="" height="200px" width="300px" />
     </div>
     <div class="big-card__title">
-      <h1>Saiu a nova versão do Angular</h1>
+      <h1>{{ cardTitle }}</h1>
     </div>
     <div class="big-card__description">
       <p>
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ex, nostrum!
-        Sapiente, beatae? Iste ipsam quisquam blanditiis. Fuga, repellendus
-        nihil? Sint accusantium dolore sit blanditiis harum autem fugit illo
-        fuga ab?
+        {{ cardDescription }}
       </p>
     </div>
   </a>
